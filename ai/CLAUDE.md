@@ -98,7 +98,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## Artifacts
 
-- Every generated HTML file must be written under `~/.agent/artifacts/` (absolute: `/Users/maybe/.agent/artifacts/`), never the cwd, Desktop, or a project dir.
+- Every generated HTML file must be written under `~/.agent/artifacts/`, never the cwd, Desktop, or a project dir.
 - Create the directory if missing, then open or report the absolute path.
 - Applies to all standalone HTML output (courses, dashboards, diagrams, slides, reports) unless the user names a different destination.
 - Before writing any standalone HTML, follow the `blueprint-html` skill: start from its bundled `assets/template.html`, reuse its component blocks and design tokens, and keep its single blueprint theme.
@@ -161,7 +161,7 @@ The only exception: the user explicitly asks for a comment. Absent that instruct
 
 ### Commit Identity — HARD RULE
 
-- **GitHub** (any repo whose remote is github.com): commit and push as `mantrandev <mantrandev@gmail.com>`.
+- **GitHub** (any repo whose remote is github.com): commit and push as the identity configured in `~/.gitconfig-github`.
 - **GitLab** only: the global default identity in `~/.gitconfig`. It is not repeated here.
 - Before the first commit in a repo, verify with `git remote -v` and `git config user.email`. Never assume the global default is right — the global default is the GitLab identity.
 - `~/.gitconfig` picks the identity automatically through `includeIf "hasconfig:remote.*.url:..."` which loads `~/.gitconfig-github`. That match only fires once a remote exists, so a fresh `git init` with no remote still falls back to the GitLab identity — add the remote before the first commit.
