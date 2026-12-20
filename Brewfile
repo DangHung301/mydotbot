@@ -1,13 +1,5 @@
-tap "anomalyco/tap"
-tap "atlassian/acli"
-tap "cameroncooke/axe"
-tap "mantrandev/tap", trusted: true
-tap "steipete/tap"
-brew "atlassian/acli/acli", trusted: true
-brew "cameroncooke/axe/axe", trusted: true
 brew "apktool"
 brew "atuin"
-brew "awscli"
 brew "bash"
 brew "ccache"
 brew "cliclick"
@@ -54,7 +46,6 @@ brew "xcbeautify"
 brew "xclogparser"
 brew "xcodegen"
 brew "zoxide"
-brew "mantrandev/tap/mclmm", trusted: true
 cask "android-commandlinetools"
 cask "android-platform-tools"
 cask "bruno"
@@ -63,7 +54,6 @@ cask "gather"
 cask "gcloud-cli"
 cask "ghostty"
 cask "github-copilot-for-xcode"
-cask "mantrandev/tap/mkey-vni", trusted: true
 cask "postman"
 cask "unity-hub"
 cask "visual-studio-code"
