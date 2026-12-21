@@ -55,7 +55,7 @@ add-zsh-hook chpwd load-nvmrc
 load-nvmrc
 
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="/Users/maybe/.antigravity/antigravity/bin:$PATH"
+export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
 export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
 export PATH="$HOME/Library/Python/3.14/bin:$PATH"
 
@@ -63,11 +63,11 @@ export PATH="$HOME/Library/Python/3.14/bin:$PATH"
 source ~/Desktop/projects/confluence-cli/Scripts/confluence.zsh
 
 # opencode
-export PATH=/Users/maybe/.opencode/bin:$PATH
+export PATH="$HOME/.opencode/bin:$PATH"
 eval "$(atuin init zsh)"
 
 # Unity CLI
-. "/Users/maybe/.unity/env"
+[[ -f "$HOME/.unity/env" ]] && source "$HOME/.unity/env"
 
 export REA_ANALYSIS_PROVIDER=ghidra
 export GHIDRA_INSTALL_DIR=/opt/homebrew/opt/ghidra/libexec

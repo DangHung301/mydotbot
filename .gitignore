@@ -1,2 +1,12 @@
 .DS_Store
 ai/skills-*/synced/
+
+# Device-only links generated from ~/.localskills
+/ai/skills/build-adhoc-dev
+/ai/skills/create-gitlab-mr
+/ai/skills/create-slack-message-mr
+/ai/skills/mr-pipeline
+/ai/skills/orca-cli
+/ai/skills/tracking-events
+/ai/skills-claude/orca-cli
+/ai/skills-company/tracking-events

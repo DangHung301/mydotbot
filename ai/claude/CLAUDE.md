@@ -98,7 +98,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## Artifacts
 
-- Every generated HTML file must be written under `~/.agent/artifacts/` (absolute: `/Users/maybe/.agent/artifacts/`), never the cwd, Desktop, or a project dir.
+- Every generated HTML file must be written under `~/.agent/artifacts/`, never the cwd, Desktop, or a project dir.
 - Create the directory if missing, then open or report the absolute path.
 - Applies to all standalone HTML output (courses, dashboards, diagrams, slides, reports) unless the user names a different destination.
 - Analysis pages use `archify`: how a system works, architecture, flows, diagnoses, trade-off analysis.
@@ -163,7 +163,7 @@ The only exception: the user explicitly asks for a comment. Absent that instruct
 
 ### Commit Identity — HARD RULE
 
-- This profile commits as `mantrandev <mantrandev@gmail.com>` on GitHub repos.
+- This profile commits as the identity configured in `~/.gitconfig-github` on GitHub repos.
 - A GitLab repo does not belong in this profile — switch to `claude-company` instead of committing here.
 - Before the first commit in a repo, verify with `git remote -v` and `git config user.email`. Never assume the global default is right — the global default is the GitLab identity.
 - `~/.gitconfig` picks the identity automatically through `includeIf "hasconfig:remote.*.url:..."` which loads `~/.gitconfig-github`. That match only fires once a remote exists, so a fresh `git init` with no remote still falls back to the GitLab identity — add the remote before the first commit.
